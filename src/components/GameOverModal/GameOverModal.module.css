@@ -1,0 +1,73 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal {
+  background: linear-gradient(135deg, #faf8ef, #efe6d7);
+  padding: 40px;
+  border-radius: 32px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s ease;
+}
+
+.modal h2 {
+  font-size: 48px;
+  margin: 0 0 20px 0;
+  color: #776e65;
+}
+
+.modal p {
+  font-size: 24px;
+  color: #5a4a3a;
+  margin-bottom: 30px;
+}
+
+.playAgainBtn {
+  background: #8f7a66;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 32px;
+  border-radius: 40px;
+  color: #f9f6f2;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #5e4b3a;
+  transition: 0.07s linear;
+  font-family: inherit;
+}
+
+.playAgainBtn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #5e4b3a;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

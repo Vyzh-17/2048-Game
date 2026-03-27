@@ -1,0 +1,31 @@
+.scorePanel {
+  display: flex;
+  gap: 16px;
+  background: #bbada0;
+  border-radius: 20px;
+  padding: 4px;
+}
+
+.scoreBox,
+.bestBox {
+  background: #e6dfd1;
+  border-radius: 18px;
+  padding: 8px 18px;
+  text-align: center;
+  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.05), 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.scoreLabel {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #776e65;
+}
+
+.scoreValue {
+  font-size: 28px;
+  font-weight: 800;
+  color: #5a4a3a;
+  line-height: 1;
+}

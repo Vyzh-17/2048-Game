@@ -1,0 +1,17 @@
+.grid {
+  width: 400px;
+  margin: 16px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  background: #bbada0;
+  padding: 8px;
+  border-radius: 24px;
+}
+
+@media (max-width: 480px) {
+  .grid {
+    width: 92vw;
+    gap: 8px;
+  }
+}
